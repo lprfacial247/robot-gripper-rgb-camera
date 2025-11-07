@@ -1,0 +1,29 @@
+Here are some GitHub repositories for monocular depth estimation from a single RGB image, using deep learning:
+
+Estimating Depth from RGB and Sparse Sensing
+https://github.com/lakshjaisinghani/Estimating-Depth-from-RGB-and-Sparse-Sensing
+Deep model that produces dense depth maps from RGB images with sparse depth input, based on NYU Depth V2 dataset.​
+
+MonoDepth (ROS demo)
+https://github.com/tentone/monodepth
+Python ROS node for depth estimation from monocular RGB data using transfer learning methods.​
+
+Monocular Depth Estimation from a Single Image
+https://github.com/Mpasiowiec/Monocular-Depth-Estimation-from-a-Single-Image
+Code and experiments for monocular depth estimation with deep convolutional neural networks.​
+
+Depth Pro by Apple
+https://github.com/apple/ml-depth-pro
+Foundation model for zero-shot metric monocular depth estimation with high accuracy and fast inference.​
+
+M4Depth
+https://github.com/michael-fonder/M4Depth
+Lightweight, real-time network designed for depth estimation from RGB image sequences in unknown environments.​
+
+Awesome Monocular Depth Estimation (List)
+https://github.com/choyingw/Awesome-Monocular-Depth
+Curated list of recent monocular depth estimation research and implementations.​
+
+These repositories provide a great starting point for experimenting with deep learning-based depth image generation from RGB inputs, including code, pretrained models, and training scripts.
+
+You can explore and select one depending on your application requirements and environment
